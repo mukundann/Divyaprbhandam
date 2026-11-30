@@ -15,9 +15,11 @@
       "/aruLicheyal/1TA/audiofiles/1TA_91_100.ogg",
       "/aruLicheyal/1TA/markers/marker_1ta_timelines.js",
       "/aruLicheyal/1TA/text/marker_1ta_en.js",
-      "/aruLicheyal/1TA/text/marker_1ta_ta.js"
+      "/aruLicheyal/1TA/text/marker_1ta_ka.js",
+      "/aruLicheyal/1TA/text/marker_1ta_ta.js",
+      "/aruLicheyal/1TA/text/marker_1ta_te.js"
     ],
-    "sizeBytes": 2636634
+    "sizeBytes": 2715453
   },
   "2TA": {
     "fullyLocal": true,
@@ -34,9 +36,12 @@
       "/aruLicheyal/2TA/audiofiles/2TA_81_90.ogg",
       "/aruLicheyal/2TA/audiofiles/2TA_91_100.ogg",
       "/aruLicheyal/2TA/markers/marker_2ta_timelines.js",
-      "/aruLicheyal/2TA/text/marker_2ta_ta.js"
+      "/aruLicheyal/2TA/text/marker_2ta_en.js",
+      "/aruLicheyal/2TA/text/marker_2ta_ka.js",
+      "/aruLicheyal/2TA/text/marker_2ta_ta.js",
+      "/aruLicheyal/2TA/text/marker_2ta_te.js"
     ],
-    "sizeBytes": 2436218
+    "sizeBytes": 2536547
   },
   "3TA": {
     "fullyLocal": true,
@@ -54,9 +59,11 @@
       "/aruLicheyal/3TA/audiofiles/3TA_91_100.ogg",
       "/aruLicheyal/3TA/markers/marker_3ta_timelines.js",
       "/aruLicheyal/3TA/text/marker_3ta_en.js",
-      "/aruLicheyal/3TA/text/marker_3ta_ta.js"
+      "/aruLicheyal/3TA/text/marker_3ta_ka.js",
+      "/aruLicheyal/3TA/text/marker_3ta_ta.js",
+      "/aruLicheyal/3TA/text/marker_3ta_te.js"
     ],
-    "sizeBytes": 2465980
+    "sizeBytes": 2549970
   },
   "4TA": {
     "fullyLocal": true,
@@ -74,9 +81,11 @@
       "/aruLicheyal/4TA/audiofiles/4TA_91_96.ogg",
       "/aruLicheyal/4TA/markers/marker_4ta_timelines.js",
       "/aruLicheyal/4TA/text/marker_4ta_en.js",
-      "/aruLicheyal/4TA/text/marker_4ta_ta.js"
+      "/aruLicheyal/4TA/text/marker_4ta_ka.js",
+      "/aruLicheyal/4TA/text/marker_4ta_ta.js",
+      "/aruLicheyal/4TA/text/marker_4ta_te.js"
     ],
-    "sizeBytes": 2376247
+    "sizeBytes": 2454958
   },
   "AAP": {
     "fullyLocal": true,
@@ -85,9 +94,24 @@
       "/aruLicheyal/AAP/audiofiles/AAP_1.ogg",
       "/aruLicheyal/AAP/markers/marker_aap_timelines.js",
       "/aruLicheyal/AAP/text/marker_aap_en.js",
-      "/aruLicheyal/AAP/text/marker_aap_ta.js"
+      "/aruLicheyal/AAP/text/marker_aap_ka.js",
+      "/aruLicheyal/AAP/text/marker_aap_ta.js",
+      "/aruLicheyal/AAP/text/marker_aap_te.js"
     ],
-    "sizeBytes": 635404
+    "sizeBytes": 649047
+  },
+  "IYLS": {
+    "fullyLocal": true,
+    "assets": [
+      "/aruLicheyal/IYLS/audiofiles/IYLS_0.ogg",
+      "/aruLicheyal/IYLS/audiofiles/IYLS_1.ogg",
+      "/aruLicheyal/IYLS/markers/marker_iyls_timelines.js",
+      "/aruLicheyal/IYLS/text/marker_iyls_en.js",
+      "/aruLicheyal/IYLS/text/marker_iyls_ka.js",
+      "/aruLicheyal/IYLS/text/marker_iyls_ta.js",
+      "/aruLicheyal/IYLS/text/marker_iyls_te.js"
+    ],
+    "sizeBytes": 255521
   },
   "KCT": {
     "fullyLocal": true,
@@ -96,9 +120,11 @@
       "/aruLicheyal/KCT/audiofiles/KCT_1.ogg",
       "/aruLicheyal/KCT/markers/marker_kct_timelines.js",
       "/aruLicheyal/KCT/text/marker_kct_en.js",
-      "/aruLicheyal/KCT/text/marker_kct_ta.js"
+      "/aruLicheyal/KCT/text/marker_kct_ka.js",
+      "/aruLicheyal/KCT/text/marker_kct_ta.js",
+      "/aruLicheyal/KCT/text/marker_kct_te.js"
     ],
-    "sizeBytes": 495741
+    "sizeBytes": 507400
   },
   "NAT": {
     "fullyLocal": true,
@@ -120,9 +146,11 @@
       "/aruLicheyal/NAT/audiofiles/NAT_9.ogg",
       "/aruLicheyal/NAT/markers/marker_nat_timelines.js",
       "/aruLicheyal/NAT/text/marker_nat_en.js",
-      "/aruLicheyal/NAT/text/marker_nat_ta.js"
+      "/aruLicheyal/NAT/text/marker_nat_ka.js",
+      "/aruLicheyal/NAT/text/marker_nat_ta.js",
+      "/aruLicheyal/NAT/text/marker_nat_te.js"
     ],
-    "sizeBytes": 6036200
+    "sizeBytes": 5976201
   },
   "PAT": {
     "fullyLocal": false,
@@ -176,17 +204,27 @@
       "/aruLicheyal/PAT/markers/timelines_4.js",
       "/aruLicheyal/PAT/markers/timelines_5.js",
       "/aruLicheyal/PAT/text/1_en.js",
+      "/aruLicheyal/PAT/text/1_ka.js",
       "/aruLicheyal/PAT/text/1_ta.js",
+      "/aruLicheyal/PAT/text/1_te.js",
       "/aruLicheyal/PAT/text/2_en.js",
+      "/aruLicheyal/PAT/text/2_ka.js",
       "/aruLicheyal/PAT/text/2_ta.js",
+      "/aruLicheyal/PAT/text/2_te.js",
       "/aruLicheyal/PAT/text/3_en.js",
+      "/aruLicheyal/PAT/text/3_ka.js",
       "/aruLicheyal/PAT/text/3_ta.js",
+      "/aruLicheyal/PAT/text/3_te.js",
       "/aruLicheyal/PAT/text/4_en.js",
+      "/aruLicheyal/PAT/text/4_ka.js",
       "/aruLicheyal/PAT/text/4_ta.js",
+      "/aruLicheyal/PAT/text/4_te.js",
       "/aruLicheyal/PAT/text/5_en.js",
-      "/aruLicheyal/PAT/text/5_ta.js"
+      "/aruLicheyal/PAT/text/5_ka.js",
+      "/aruLicheyal/PAT/text/5_ta.js",
+      "/aruLicheyal/PAT/text/5_te.js"
     ],
-    "sizeBytes": 16302620,
+    "sizeBytes": 16855827,
     "note": "Partial \u2014 only hosted audio and markers included"
   },
   "PMT": {
@@ -205,23 +243,39 @@
       "/aruLicheyal/PMT/audiofiles/PMT_9.ogg",
       "/aruLicheyal/PMT/markers/marker_pmt_timelines.js",
       "/aruLicheyal/PMT/text/marker_pmt_en.js",
-      "/aruLicheyal/PMT/text/marker_pmt_ta.js"
+      "/aruLicheyal/PMT/text/marker_pmt_ka.js",
+      "/aruLicheyal/PMT/text/marker_pmt_ta.js",
+      "/aruLicheyal/PMT/text/marker_pmt_te.js"
     ],
-    "sizeBytes": 4434565
+    "sizeBytes": 4476189
   },
   "PTA": {
-    "fullyLocal": false,
+    "fullyLocal": true,
     "assets": [
+      "/aruLicheyal/PTA/audiofiles/PTA_0.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_11_20.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_1_10.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_21_30.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_31_40.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_41_50.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_51_60.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_61_70.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_71_80.ogg",
+      "/aruLicheyal/PTA/audiofiles/PTA_81_87.ogg",
       "/aruLicheyal/PTA/markers/marker_pta_timelines.js",
-      "/aruLicheyal/PTA/text/marker_pta_ta.js"
+      "/aruLicheyal/PTA/text/marker_pta_en.js",
+      "/aruLicheyal/PTA/text/marker_pta_ka.js",
+      "/aruLicheyal/PTA/text/marker_pta_ta.js",
+      "/aruLicheyal/PTA/text/marker_pta_te.js"
     ],
-    "sizeBytes": 38302,
-    "note": "Markers/text only \u2014 no local audio files"
+    "sizeBytes": 2050655
   },
   "PTM": {
     "fullyLocal": false,
     "assets": [
       "/aruLicheyal/PTM/audiofiles/PTM_0.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_1.1.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_1.2.ogg",
       "/aruLicheyal/PTM/audiofiles/PTM_11.8.ogg",
       "/aruLicheyal/PTM/audiofiles/PTM_5.1.ogg",
       "/aruLicheyal/PTM/audiofiles/PTM_5.10.ogg",
@@ -234,8 +288,26 @@
       "/aruLicheyal/PTM/audiofiles/PTM_5.8.ogg",
       "/aruLicheyal/PTM/audiofiles/PTM_5.9.ogg",
       "/aruLicheyal/PTM/audiofiles/PTM_6.1.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_6.10.ogg",
       "/aruLicheyal/PTM/audiofiles/PTM_6.2.ogg",
       "/aruLicheyal/PTM/audiofiles/PTM_6.3.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_6.4.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_6.5.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_6.6.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_6.7.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_6.8.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_6.9.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_7.1.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_7.2.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_7.3.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_7.4.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_7.5.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_7.6.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_7.7.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_8.1.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_8.2.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_8.3.ogg",
+      "/aruLicheyal/PTM/audiofiles/PTM_8.4.ogg",
       "/aruLicheyal/PTM/markers/timelines_0.js",
       "/aruLicheyal/PTM/markers/timelines_1.js",
       "/aruLicheyal/PTM/markers/timelines_10.js",
@@ -248,23 +320,66 @@
       "/aruLicheyal/PTM/markers/timelines_7.js",
       "/aruLicheyal/PTM/markers/timelines_8.js",
       "/aruLicheyal/PTM/markers/timelines_9.js",
+      "/aruLicheyal/PTM/text/0_ka.js",
       "/aruLicheyal/PTM/text/0_ta.js",
+      "/aruLicheyal/PTM/text/0_te.js",
+      "/aruLicheyal/PTM/text/10_ka.js",
       "/aruLicheyal/PTM/text/10_ta.js",
+      "/aruLicheyal/PTM/text/10_te.js",
+      "/aruLicheyal/PTM/text/11_ka.js",
       "/aruLicheyal/PTM/text/11_ta.js",
+      "/aruLicheyal/PTM/text/11_te.js",
+      "/aruLicheyal/PTM/text/1_en.js",
+      "/aruLicheyal/PTM/text/1_ka.js",
       "/aruLicheyal/PTM/text/1_ta.js",
+      "/aruLicheyal/PTM/text/1_te.js",
+      "/aruLicheyal/PTM/text/2_en.js",
+      "/aruLicheyal/PTM/text/2_ka.js",
       "/aruLicheyal/PTM/text/2_ta.js",
+      "/aruLicheyal/PTM/text/2_te.js",
+      "/aruLicheyal/PTM/text/3_en.js",
+      "/aruLicheyal/PTM/text/3_ka.js",
       "/aruLicheyal/PTM/text/3_ta.js",
+      "/aruLicheyal/PTM/text/3_te.js",
+      "/aruLicheyal/PTM/text/4_en.js",
+      "/aruLicheyal/PTM/text/4_ka.js",
       "/aruLicheyal/PTM/text/4_ta.js",
+      "/aruLicheyal/PTM/text/4_te.js",
       "/aruLicheyal/PTM/text/5_en.js",
+      "/aruLicheyal/PTM/text/5_ka.js",
       "/aruLicheyal/PTM/text/5_ta.js",
+      "/aruLicheyal/PTM/text/5_te.js",
       "/aruLicheyal/PTM/text/6_en.js",
+      "/aruLicheyal/PTM/text/6_ka.js",
       "/aruLicheyal/PTM/text/6_ta.js",
+      "/aruLicheyal/PTM/text/6_te.js",
+      "/aruLicheyal/PTM/text/7_en.js",
+      "/aruLicheyal/PTM/text/7_ka.js",
       "/aruLicheyal/PTM/text/7_ta.js",
+      "/aruLicheyal/PTM/text/7_te.js",
+      "/aruLicheyal/PTM/text/8_ka.js",
       "/aruLicheyal/PTM/text/8_ta.js",
-      "/aruLicheyal/PTM/text/9_ta.js"
+      "/aruLicheyal/PTM/text/8_te.js",
+      "/aruLicheyal/PTM/text/9_ka.js",
+      "/aruLicheyal/PTM/text/9_ta.js",
+      "/aruLicheyal/PTM/text/9_te.js"
     ],
-    "sizeBytes": 5996784,
+    "sizeBytes": 13512756,
     "note": "Partial \u2014 only hosted audio and markers included"
+  },
+  "PTMDL": {
+    "fullyLocal": true,
+    "assets": [
+      "/aruLicheyal/PTMDL/audiofiles/PTMDL_0.ogg",
+      "/aruLicheyal/PTMDL/audiofiles/PTMDL_11_20.ogg",
+      "/aruLicheyal/PTMDL/audiofiles/PTMDL_1_10.ogg",
+      "/aruLicheyal/PTMDL/markers/marker_ptmdl_timelines.js",
+      "/aruLicheyal/PTMDL/text/marker_ptmdl_en.js",
+      "/aruLicheyal/PTMDL/text/marker_ptmdl_ka.js",
+      "/aruLicheyal/PTMDL/text/marker_ptmdl_ta.js",
+      "/aruLicheyal/PTMDL/text/marker_ptmdl_te.js"
+    ],
+    "sizeBytes": 634633
   },
   "PTN": {
     "fullyLocal": true,
@@ -273,9 +388,11 @@
       "/aruLicheyal/PTN/audiofiles/PTN_1.ogg",
       "/aruLicheyal/PTN/audiofiles/PTN_2.ogg",
       "/aruLicheyal/PTN/markers/marker_ptn_timelines.js",
-      "/aruLicheyal/PTN/text/marker_ptn_ta.js"
+      "/aruLicheyal/PTN/text/marker_ptn_ka.js",
+      "/aruLicheyal/PTN/text/marker_ptn_ta.js",
+      "/aruLicheyal/PTN/text/marker_ptn_te.js"
     ],
-    "sizeBytes": 351609
+    "sizeBytes": 361403
   },
   "RN": {
     "fullyLocal": true,
@@ -294,9 +411,24 @@
       "/aruLicheyal/RN/audiofiles/RN_91_100.ogg",
       "/aruLicheyal/RN/markers/marker_rn_timelines.js",
       "/aruLicheyal/RN/text/marker_rn_en.js",
-      "/aruLicheyal/RN/text/marker_rn_ta.js"
+      "/aruLicheyal/RN/text/marker_rn_ka.js",
+      "/aruLicheyal/RN/text/marker_rn_ta.js",
+      "/aruLicheyal/RN/text/marker_rn_te.js"
     ],
-    "sizeBytes": 4335861
+    "sizeBytes": 4455809
+  },
+  "STMDL": {
+    "fullyLocal": true,
+    "assets": [
+      "/aruLicheyal/STMDL/audiofiles/STMDL_0.ogg",
+      "/aruLicheyal/STMDL/audiofiles/STMDL_1.ogg",
+      "/aruLicheyal/STMDL/markers/marker_stmdl_timelines.js",
+      "/aruLicheyal/STMDL/text/marker_stmdl_en.js",
+      "/aruLicheyal/STMDL/text/marker_stmdl_ka.js",
+      "/aruLicheyal/STMDL/text/marker_stmdl_ta.js",
+      "/aruLicheyal/STMDL/text/marker_stmdl_te.js"
+    ],
+    "sizeBytes": 1165621
   },
   "TCV": {
     "fullyLocal": true,
@@ -316,9 +448,11 @@
       "/aruLicheyal/TCV/audiofiles/TCV_91_100.ogg",
       "/aruLicheyal/TCV/markers/marker_tcv_timelines.js",
       "/aruLicheyal/TCV/text/marker_tcv_en.js",
-      "/aruLicheyal/TCV/text/marker_tcv_ta.js"
+      "/aruLicheyal/TCV/text/marker_tcv_ka.js",
+      "/aruLicheyal/TCV/text/marker_tcv_ta.js",
+      "/aruLicheyal/TCV/text/marker_tcv_te.js"
     ],
-    "sizeBytes": 3856915
+    "sizeBytes": 3979890
   },
   "TCV2": {
     "fullyLocal": true,
@@ -338,9 +472,11 @@
       "/aruLicheyal/TCV2/audiofiles/TCV2_91_100.ogg",
       "/aruLicheyal/TCV2/markers/marker_tcv2_timelines.js",
       "/aruLicheyal/TCV2/text/marker_tcv2_en.js",
-      "/aruLicheyal/TCV2/text/marker_tcv2_ta.js"
+      "/aruLicheyal/TCV2/text/marker_tcv2_ka.js",
+      "/aruLicheyal/TCV2/text/marker_tcv2_ta.js",
+      "/aruLicheyal/TCV2/text/marker_tcv2_te.js"
     ],
-    "sizeBytes": 3141228
+    "sizeBytes": 3227207
   },
   "TKT": {
     "fullyLocal": true,
@@ -350,9 +486,11 @@
       "/aruLicheyal/TKT/audiofiles/TKT_1_10.ogg",
       "/aruLicheyal/TKT/markers/marker_tkt_timelines.js",
       "/aruLicheyal/TKT/text/marker_tkt_en.js",
-      "/aruLicheyal/TKT/text/marker_tkt_ta.js"
+      "/aruLicheyal/TKT/text/marker_tkt_ka.js",
+      "/aruLicheyal/TKT/text/marker_tkt_ta.js",
+      "/aruLicheyal/TKT/text/marker_tkt_te.js"
     ],
-    "sizeBytes": 896132
+    "sizeBytes": 926430
   },
   "TML": {
     "fullyLocal": true,
@@ -364,9 +502,12 @@
       "/aruLicheyal/TML/audiofiles/TML_31_40.ogg",
       "/aruLicheyal/TML/audiofiles/TML_41_45.ogg",
       "/aruLicheyal/TML/markers/marker_tml_timelines.js",
-      "/aruLicheyal/TML/text/marker_tml_ta.js"
+      "/aruLicheyal/TML/text/marker_tml_en.js",
+      "/aruLicheyal/TML/text/marker_tml_ka.js",
+      "/aruLicheyal/TML/text/marker_tml_ta.js",
+      "/aruLicheyal/TML/text/marker_tml_te.js"
     ],
-    "sizeBytes": 1669610
+    "sizeBytes": 1730435
   },
   "TNT": {
     "fullyLocal": true,
@@ -377,9 +518,11 @@
       "/aruLicheyal/TNT/audiofiles/TNT_21_30.ogg",
       "/aruLicheyal/TNT/markers/marker_tnt_timelines.js",
       "/aruLicheyal/TNT/text/marker_tnt_en.js",
-      "/aruLicheyal/TNT/text/marker_tnt_ta.js"
+      "/aruLicheyal/TNT/text/marker_tnt_ka.js",
+      "/aruLicheyal/TNT/text/marker_tnt_ta.js",
+      "/aruLicheyal/TNT/text/marker_tnt_te.js"
     ],
-    "sizeBytes": 1733788
+    "sizeBytes": 1786547
   },
   "TPE": {
     "fullyLocal": true,
@@ -388,9 +531,11 @@
       "/aruLicheyal/TPE/audiofiles/TPE_1_10.ogg",
       "/aruLicheyal/TPE/markers/marker_tpe_timelines.js",
       "/aruLicheyal/TPE/text/marker_tpe_en.js",
-      "/aruLicheyal/TPE/text/marker_tpe_ta.js"
+      "/aruLicheyal/TPE/text/marker_tpe_ka.js",
+      "/aruLicheyal/TPE/text/marker_tpe_ta.js",
+      "/aruLicheyal/TPE/text/marker_tpe_te.js"
     ],
-    "sizeBytes": 770269
+    "sizeBytes": 788909
   },
   "TPL": {
     "fullyLocal": true,
@@ -399,9 +544,11 @@
       "/aruLicheyal/TPL/audiofiles/TPL_1.ogg",
       "/aruLicheyal/TPL/markers/marker_tpl_timelines.js",
       "/aruLicheyal/TPL/text/marker_tpl_en.js",
-      "/aruLicheyal/TPL/text/marker_tpl_ta.js"
+      "/aruLicheyal/TPL/text/marker_tpl_ka.js",
+      "/aruLicheyal/TPL/text/marker_tpl_ta.js",
+      "/aruLicheyal/TPL/text/marker_tpl_te.js"
     ],
-    "sizeBytes": 810548
+    "sizeBytes": 829377
   },
   "TPV": {
     "fullyLocal": true,
@@ -412,18 +559,24 @@
       "/aruLicheyal/TPV/audiofiles/TPV_21_30.ogg",
       "/aruLicheyal/TPV/markers/marker_tpv_timelines.js",
       "/aruLicheyal/TPV/text/marker_tpv_en.js",
-      "/aruLicheyal/TPV/text/marker_tpv_ta.js"
+      "/aruLicheyal/TPV/text/marker_tpv_ka.js",
+      "/aruLicheyal/TPV/text/marker_tpv_ta.js",
+      "/aruLicheyal/TPV/text/marker_tpv_te.js"
     ],
-    "sizeBytes": 2652436
+    "sizeBytes": 2707860
   },
   "TVK": {
-    "fullyLocal": false,
+    "fullyLocal": true,
     "assets": [
+      "/aruLicheyal/TVK/audiofiles/TVK_0.ogg",
+      "/aruLicheyal/TVK/audiofiles/TVK_1.ogg",
       "/aruLicheyal/TVK/markers/marker_tvk_timelines.js",
-      "/aruLicheyal/TVK/text/marker_tvk_ta.js"
+      "/aruLicheyal/TVK/text/marker_tvk_en.js",
+      "/aruLicheyal/TVK/text/marker_tvk_ka.js",
+      "/aruLicheyal/TVK/text/marker_tvk_ta.js",
+      "/aruLicheyal/TVK/text/marker_tvk_te.js"
     ],
-    "sizeBytes": 6766,
-    "note": "Markers/text only \u2014 no local audio files"
+    "sizeBytes": 388949
   },
   "TVM": {
     "fullyLocal": false,
@@ -439,6 +592,16 @@
       "/aruLicheyal/TVM/audiofiles/TVM_1.7.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_1.8.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_1.9.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.1.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.10.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.2.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.3.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.4.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.5.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.6.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.7.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.8.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_10.9.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_2.1.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_2.10.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_2.2.ogg",
@@ -450,12 +613,75 @@
       "/aruLicheyal/TVM/audiofiles/TVM_2.8.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_2.9.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_3.1.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_3.10.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_3.2.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_3.3.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_3.4.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_3.5.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_3.6.ogg",
       "/aruLicheyal/TVM/audiofiles/TVM_3.7.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_3.8.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_3.9.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.1.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.10.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.2.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.3.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.4.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.5.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.6.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.7.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.8.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_4.9.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.1.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.10.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.2.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.3.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.4.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.5.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.6.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.7.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.8.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_5.9.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.1.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.10.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.2.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.3.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.4.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.5.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.6.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.7.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.8.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_6.9.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.1.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.10.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.2.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.3.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.4.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.5.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.6.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.7.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.8.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_7.9.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.1.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.10.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.2.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.3.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.4.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.5.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.6.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.7.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.8.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_8.9.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.1.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.10.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.2.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.3.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.4.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.5.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.6.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.7.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.8.ogg",
+      "/aruLicheyal/TVM/audiofiles/TVM_9.9.ogg",
       "/aruLicheyal/TVM/markers/timelines_0.js",
       "/aruLicheyal/TVM/markers/timelines_1.js",
       "/aruLicheyal/TVM/markers/timelines_10.js",
@@ -467,30 +693,75 @@
       "/aruLicheyal/TVM/markers/timelines_7.js",
       "/aruLicheyal/TVM/markers/timelines_8.js",
       "/aruLicheyal/TVM/markers/timelines_9.js",
+      "/aruLicheyal/TVM/text/0_en.js",
+      "/aruLicheyal/TVM/text/0_ka.js",
       "/aruLicheyal/TVM/text/0_ta.js",
+      "/aruLicheyal/TVM/text/0_te.js",
       "/aruLicheyal/TVM/text/10_en.js",
+      "/aruLicheyal/TVM/text/10_ka.js",
       "/aruLicheyal/TVM/text/10_ta.js",
+      "/aruLicheyal/TVM/text/10_te.js",
       "/aruLicheyal/TVM/text/1_en.js",
+      "/aruLicheyal/TVM/text/1_ka.js",
       "/aruLicheyal/TVM/text/1_ta.js",
+      "/aruLicheyal/TVM/text/1_te.js",
       "/aruLicheyal/TVM/text/2_en.js",
+      "/aruLicheyal/TVM/text/2_ka.js",
       "/aruLicheyal/TVM/text/2_ta.js",
+      "/aruLicheyal/TVM/text/2_te.js",
       "/aruLicheyal/TVM/text/3_en.js",
+      "/aruLicheyal/TVM/text/3_ka.js",
       "/aruLicheyal/TVM/text/3_ta.js",
+      "/aruLicheyal/TVM/text/3_te.js",
       "/aruLicheyal/TVM/text/4_en.js",
+      "/aruLicheyal/TVM/text/4_ka.js",
       "/aruLicheyal/TVM/text/4_ta.js",
+      "/aruLicheyal/TVM/text/4_te.js",
       "/aruLicheyal/TVM/text/5_en.js",
+      "/aruLicheyal/TVM/text/5_ka.js",
       "/aruLicheyal/TVM/text/5_ta.js",
+      "/aruLicheyal/TVM/text/5_te.js",
       "/aruLicheyal/TVM/text/6_en.js",
+      "/aruLicheyal/TVM/text/6_ka.js",
       "/aruLicheyal/TVM/text/6_ta.js",
+      "/aruLicheyal/TVM/text/6_te.js",
       "/aruLicheyal/TVM/text/7_en.js",
+      "/aruLicheyal/TVM/text/7_ka.js",
       "/aruLicheyal/TVM/text/7_ta.js",
+      "/aruLicheyal/TVM/text/7_te.js",
       "/aruLicheyal/TVM/text/8_en.js",
+      "/aruLicheyal/TVM/text/8_ka.js",
       "/aruLicheyal/TVM/text/8_ta.js",
+      "/aruLicheyal/TVM/text/8_te.js",
       "/aruLicheyal/TVM/text/9_en.js",
-      "/aruLicheyal/TVM/text/9_ta.js"
+      "/aruLicheyal/TVM/text/9_ka.js",
+      "/aruLicheyal/TVM/text/9_ta.js",
+      "/aruLicheyal/TVM/text/9_te.js"
     ],
-    "sizeBytes": 8785603,
+    "sizeBytes": 32536277,
     "note": "Partial \u2014 only hosted audio and markers included"
+  },
+  "TVMNA": {
+    "fullyLocal": true,
+    "assets": [
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_0.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_11_20.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_1_10.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_21_30.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_31_40.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_41_50.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_51_60.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_61_70.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_71_80.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_81_90.ogg",
+      "/aruLicheyal/TVMNA/audiofiles/TVMNA_91_100.ogg",
+      "/aruLicheyal/TVMNA/markers/marker_tvmna_timelines.js",
+      "/aruLicheyal/TVMNA/text/marker_tvmna_en.js",
+      "/aruLicheyal/TVMNA/text/marker_tvmna_ka.js",
+      "/aruLicheyal/TVMNA/text/marker_tvmna_ta.js",
+      "/aruLicheyal/TVMNA/text/marker_tvmna_te.js"
+    ],
+    "sizeBytes": 2452099
   },
   "TVS": {
     "fullyLocal": true,
@@ -498,9 +769,12 @@
       "/aruLicheyal/TVS/audiofiles/TVS_0.ogg",
       "/aruLicheyal/TVS/audiofiles/TVS_1.ogg",
       "/aruLicheyal/TVS/markers/marker_tvs_timelines.js",
-      "/aruLicheyal/TVS/text/marker_tvs_ta.js"
+      "/aruLicheyal/TVS/text/marker_tvs_en.js",
+      "/aruLicheyal/TVS/text/marker_tvs_ka.js",
+      "/aruLicheyal/TVS/text/marker_tvs_ta.js",
+      "/aruLicheyal/TVS/text/marker_tvs_te.js"
     ],
-    "sizeBytes": 466382
+    "sizeBytes": 485907
   },
   "TVT": {
     "fullyLocal": true,
@@ -511,10 +785,18 @@
       "/aruLicheyal/TVT/audiofiles/TVT_21_30.ogg",
       "/aruLicheyal/TVT/audiofiles/TVT_31_40.ogg",
       "/aruLicheyal/TVT/audiofiles/TVT_41_50.ogg",
+      "/aruLicheyal/TVT/audiofiles/TVT_51_60.ogg",
+      "/aruLicheyal/TVT/audiofiles/TVT_61_70.ogg",
+      "/aruLicheyal/TVT/audiofiles/TVT_71_80.ogg",
+      "/aruLicheyal/TVT/audiofiles/TVT_81_90.ogg",
+      "/aruLicheyal/TVT/audiofiles/TVT_91_100.ogg",
       "/aruLicheyal/TVT/markers/marker_tvt_timelines.js",
-      "/aruLicheyal/TVT/text/marker_tvt_ta.js"
+      "/aruLicheyal/TVT/text/marker_tvt_en.js",
+      "/aruLicheyal/TVT/text/marker_tvt_ka.js",
+      "/aruLicheyal/TVT/text/marker_tvt_ta.js",
+      "/aruLicheyal/TVT/text/marker_tvt_te.js"
     ],
-    "sizeBytes": 1766780
+    "sizeBytes": 3357643
   },
   "URM": {
     "fullyLocal": true,
@@ -530,9 +812,11 @@
       "/aruLicheyal/URM/audiofiles/URM_71_74.ogg",
       "/aruLicheyal/URM/markers/marker_urm_timelines.js",
       "/aruLicheyal/URM/text/marker_urm_en.js",
-      "/aruLicheyal/URM/text/marker_urm_ta.js"
+      "/aruLicheyal/URM/text/marker_urm_ka.js",
+      "/aruLicheyal/URM/text/marker_urm_ta.js",
+      "/aruLicheyal/URM/text/marker_urm_te.js"
     ],
-    "sizeBytes": 2690692
+    "sizeBytes": 2757285
   },
   "VTN": {
     "fullyLocal": true,
@@ -541,14 +825,26 @@
       "/aruLicheyal/VTN/audiofiles/VTN_1.ogg",
       "/aruLicheyal/VTN/audiofiles/VTN_2.ogg",
       "/aruLicheyal/VTN/markers/marker_vtn_timelines.js",
-      "/aruLicheyal/VTN/text/marker_vtn_ta.js"
+      "/aruLicheyal/VTN/text/marker_vtn_ka.js",
+      "/aruLicheyal/VTN/text/marker_vtn_ta.js",
+      "/aruLicheyal/VTN/text/marker_vtn_te.js"
     ],
-    "sizeBytes": 1789354
+    "sizeBytes": 1884392
   },
   "YRV": {
-    "fullyLocal": false,
-    "assets": [],
-    "sizeBytes": 0,
-    "note": "No local assets under aruLicheyal/"
+    "fullyLocal": true,
+    "assets": [
+      "/aruLicheyal/YRV/audiofiles/YRV_0.ogg",
+      "/aruLicheyal/YRV/audiofiles/YRV_11_20.ogg",
+      "/aruLicheyal/YRV/audiofiles/YRV_1_10.ogg",
+      "/aruLicheyal/YRV/audiofiles/YRV_21_21.ogg",
+      "/aruLicheyal/YRV/markers/marker_yrv_timelines.js",
+      "/aruLicheyal/YRV/text/marker_yrv_en.js",
+      "/aruLicheyal/YRV/text/marker_yrv_ka.js",
+      "/aruLicheyal/YRV/text/marker_yrv_sa.js",
+      "/aruLicheyal/YRV/text/marker_yrv_ta.js",
+      "/aruLicheyal/YRV/text/marker_yrv_te.js"
+    ],
+    "sizeBytes": 750817
   }
 }

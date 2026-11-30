@@ -57,7 +57,7 @@ HTTP_PATHS = [
     "/playerEngine.js",
     "/learningEngine.js",
     "/sync-check.json",
-    "/splitter.html",
+    "/tools/splitter.html",
     "/content-status.html",
     "/content-status.json",
     "/smoke-test-status.html",
