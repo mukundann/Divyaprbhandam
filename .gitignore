@@ -22,3 +22,6 @@ temp_downloaded.pdf
 .gitignore
 aruLicheyal/kannada_conversion_report.txt
 aruLicheyal/telegu_conversion_report.txt
+content-status.json
+offline-manifest.json
+smoke-test-status.json
