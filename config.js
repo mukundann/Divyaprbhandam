@@ -171,8 +171,9 @@ const CONFIG = {
     'TVMNA': makeGroupedBook({ key: 'TVMNA', defPas: 100, ex: { '0': 2 } }),
     'VTN': makeSimpleBook({ key: 'VTN', defPas: 13, ex: { '0': 2, '2': 28 }, maxCh: 2 }),
     'IYLS': makeGroupedBook({ key: 'IYLS', defPas: 1, ex: { '0': 8 } }),
-    'DPK': makeSimpleBook({ key: 'DPK', defPas: 5, ex: { '0': 1 } }),
     'YRV': makeGroupedBook({ key: 'YRV', defPas: 21, ex: { '0': 1 } }),
+    'DPK': makeSimpleBook({ key: 'DPK', defPas: 5, ex: { '0': 3 } }),
+    'CSLOKI': makeSimpleBook({ key: 'CSLOKI', defPas: 5, ex: { '0': 3 } }),
 };
 
 // ---------------------------------------------------------------------------
