@@ -1,20 +1,25 @@
-window.MARKER_DATABASE = window.MARKER_DATABASE  { };
+window.MARKER_DATABASE = window.MARKER_DATABASE || {};
 window.mergeLanguageTexts = function () {
     const text_bundle_ta = {
         'CSLOKI.0.steps': {
-
+            1: "ஸ்வாதயந்நிஹ ஸர்வேஷாம் த்ரய்யந்தார்தம் ஸுதுர்க்ரஹம் *** ஸ்தோத்ரயாமாஸ யோகீந்த்ர: தம் வந்தே யாமுநாஹ்வயம்",
         },
         'CSLOKI.1.steps': {
+            1: "காந்தஸ்தே புருஷோத்தம: * பணிபதி: சய்யாஸநம் * வாஹநம் வேதாத்மா விஹகேச்வரோ * யவநிகா மாயா ஜகந்மோஹிநீ *** ப்ரஹ்மேசாதி ஸுரவ்ரஜ: ஸதயித: * த்வத்தாஸதாஸீகண: * ஸ்ரீரித்யேவ ச நாம தே பகவதி * ப்ரூம: கதம் த்வாம் வயம்",
+            2: "யஸ்யாஸ்தே மஹிமாநமாத்மந இவ * த்வத்வல்லபோऽபி ப்ரபு: * நாலம் மாதுமியத்தயா நிரவதிம் * நித்யாநுகூலம் ஸ்வத: *** தாம் த்வாம் தாஸ இதி ப்ரபந்ந இதி ச * ஸ்தோஷ்யாம்யஹம் நிர்பய: * லோகைகேச்வரி லோகநாததயிதே * தாந்தே தயாம் தே விதந்",
+            3: "ஈஷத்த்வத்கருணாநிரீக்ஷணஸுதா * ஸந்துக்ஷணாத்ரக்ஷ்யதே * நஷ்டம் ப்ராக்ததலாபதஸ்த்ரிபுவநம் * ஸம்ப்ரத்யநந்தோதயம் *** ச்ரேயோ ந ஹ்யரவிந்தலோசநமந: * காந்தாப்ரஸாதாத்ருதே * ஸம்ஸ்ருத்யக்ஷரவைஷ்ணவாத்வஸு ந்ருணாம் * ஸம்பாவ்யதே கர்ஹிசித்",
+            4: "சாந்தாநந்தமஹாவிபூதிபரமம் * யத்ப்ரஹ்ம ரூபம் ஹரே: * மூர்தம் ப்ரஹ்ம ததோऽபி தத்ப்ரியதரம் * ரூபம் யதத்யத்புதம் *** யாந்யந்யாநி யதாஸுகம் விஹரதோ * ரூபாணி ஸர்வாணி தாணி * ஆஹு: ஸ்வைரநுரூபரூபவிபவை: * காடோபகூடாநி தே",
+            5: "ஆகாரத்ரயஸம்பந்நாம் * அரவிந்தநிவாஸினீம் *** அசேஷஜகதீசித்ரீம் * வந்தே வரதவல்லபாம்"
         },
     };
 
     // Non-destructive runtime merging engine
     for (const key in text_bundle_ta) {
-        window.MARKER_DATABASE[key] = window.MARKER_DATABASE[key][];
+        window.MARKER_DATABASE[key] = window.MARKER_DATABASE[key] || [];
         for (const p in text_bundle_ta[key]) {
             const idx = parseInt(p) - 1;
-            window.MARKER_DATABASE[key][idx] = window.MARKER_DATABASE[key][idx]  { p: parseInt(p) };
-            window.MARKER_DATABASE[key][idx]['text'] = window.MARKER_DATABASE[key][idx]['text']  { };
+            window.MARKER_DATABASE[key][idx] = window.MARKER_DATABASE[key][idx] || { p: parseInt(p) };
+            window.MARKER_DATABASE[key][idx]['text'] = window.MARKER_DATABASE[key][idx]['text'] || {};
             window.MARKER_DATABASE[key][idx]['text']['ta'] = text_bundle_ta[key][p];
         }
     }

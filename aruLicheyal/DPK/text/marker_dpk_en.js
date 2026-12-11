@@ -1,8 +1,9 @@
-window.MARKER_DATABASE = window.MARKER_DATABASE  { };
+window.MARKER_DATABASE = window.MARKER_DATABASE || {};
 window.mergeLanguageTexts = function () {
     const text_bundle_en = {
         'DPK.0.steps': {
-            1: "shrIvatsachihna mishrEbhyO nama uktimadhImahE *** yaduktayastrayI kaNThE yAnti manggalasUtratAm ",
+            1: "yac cakre bhaktanagare * dhāṭīpañcakam uttamam *** rāmānujāryasacchāstraṃ * vande dāśarathiṃ gurum",
+            2: "shrIvatsachihna mishrEbhyO nama uktimadhImahE *** yaduktayastrayI kaNThE yAnti manggalasUtratAm ",
 
         },
         'DPK.1.steps': {
@@ -16,11 +17,11 @@ window.mergeLanguageTexts = function () {
 
     // Non-destructive runtime merging engine
     for (const key in text_bundle_en) {
-        window.MARKER_DATABASE[key] = window.MARKER_DATABASE[key][];
+        window.MARKER_DATABASE[key] = window.MARKER_DATABASE[key] || [];
         for (const p in text_bundle_en[key]) {
             const idx = parseInt(p) - 1;
-            window.MARKER_DATABASE[key][idx] = window.MARKER_DATABASE[key][idx]  { p: parseInt(p) };
-            window.MARKER_DATABASE[key][idx]['text'] = window.MARKER_DATABASE[key][idx]['text']  { };
+            window.MARKER_DATABASE[key][idx] = window.MARKER_DATABASE[key][idx] || { p: parseInt(p) };
+            window.MARKER_DATABASE[key][idx]['text'] = window.MARKER_DATABASE[key][idx]['text'] || {};
             window.MARKER_DATABASE[key][idx]['text']['en'] = text_bundle_en[key][p];
         }
     }
