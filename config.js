@@ -176,7 +176,7 @@ const CONFIG = {
 
     'CSLOKI': makeSimpleBook({ key: 'CSLOKI', defPas: 5, ex: { '0': 3 } }),
     'DPK': makeSimpleBook({ key: 'DPK', defPas: 5, ex: { '0': 3 } }),
-    'PDC': makeSimpleBook({ key: 'PDC', defPas: 5, ex: { '0': 3 } }),
+    'PDC': makeSimpleBook({ key: 'PDC', defPas: 32, ex: { '0': 3 } }),
     'UDC': makeSimpleBook({ key: 'UDC', defPas: 13, ex: { '0': 1 } }),
     'YRV': makeGroupedBook({ key: 'YRV', defPas: 21, ex: { '0': 1 } }),
 };
